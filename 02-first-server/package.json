@@ -2,6 +2,7 @@
   "name": "tasks-server",
   "version": "1.0.0",
   "description": "A to-do list MCP server with two tools, from MCP from Zero, part 2.",
+  "license": "MIT",
   "type": "module",
   "private": true,
   "scripts": {

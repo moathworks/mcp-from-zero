@@ -10,3 +10,7 @@ The code from **MCP from Zero**, a video series on the Moath Works YouTube chann
 Each folder stands on its own: open it, run `npm install`, and follow its README.
 
 You need Node.js 22.18 or later.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Use the code in your own projects.
