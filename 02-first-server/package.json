@@ -1,0 +1,21 @@
+{
+  "name": "tasks-server",
+  "version": "1.0.0",
+  "description": "A to-do list MCP server with two tools, from MCP from Zero, part 2.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.ts",
+    "inspect": "npx @modelcontextprotocol/inspector node server.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
